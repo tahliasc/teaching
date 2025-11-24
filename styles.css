@@ -1,0 +1,40 @@
+body{
+    color: yellow;
+    background-color: black;
+}
+
+a {
+  color: yellow;
+}
+
+a:visited {
+  color: pink;
+}
+
+a:hover {
+  color: white;
+}
+
+.header{
+    background-color: white;
+    color: darkmagenta;
+    border: 4px floralwhite;
+    margin: 20px;
+    padding: 20px
+}
+
+.weather{
+    color: rgb(3, 59, 40);
+    background-color: green;
+    border: 4px antiquewhite;
+    margin: 20px;
+    padding: 20px
+}
+
+/* Background image
+body {
+  background-image: url('your-image.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+} */
